@@ -1,0 +1,543 @@
+
+/* =================================
+   EXPLORING MARS - MAIN STYLESHEET
+================================= */
+
+/* Basic page settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #10131c;
+    color: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header and Navigation */
+header {
+    background-color: #171c29;
+    padding: 20px 8%;
+    border-bottom: 1px solid #303747;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    color: #f07842;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #f4f4f4;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+    color: #f07842;
+}
+
+/* Theme Button */
+#theme-toggle {
+    background-color: #f07842;
+    color: #10131c;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#theme-toggle:hover {
+    background-color: #ff9866;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 70px 8%;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-label {
+    color: #f07842;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    color: #c5c9d2;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    width: 45%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Buttons */
+.hero-button {
+    display: inline-block;
+    background-color: #f07842;
+    color: #10131c;
+    text-decoration: none;
+    padding: 13px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #ff9866;
+}
+
+/* Introduction Section */
+.intro {
+    background-color: #171c29;
+    padding: 65px 12%;
+    text-align: center;
+}
+
+.intro h2,
+.featured h2,
+.discover h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    max-width: 850px;
+    margin: 15px auto;
+    color: #c5c9d2;
+}
+
+/* Featured Rover Section */
+.featured {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.section-description {
+    color: #c5c9d2;
+    margin-bottom: 35px;
+}
+
+.rover-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+    text-align: left;
+}
+
+.rover-card {
+    background-color: #202737;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.rover-card:hover {
+    transform: translateY(-5px);
+}
+
+.rover-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    color: #f07842;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: #c5c9d2;
+    margin-bottom: 18px;
+}
+
+.card-content a {
+    color: #ff9866;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card-content a:hover {
+    text-decoration: underline;
+}
+
+/* Discover Section */
+.discover {
+    background-color: #252c3b;
+    text-align: center;
+    padding: 70px 8%;
+}
+
+.discover p {
+    color: #c5c9d2;
+    margin-bottom: 25px;
+}
+
+/* Footer */
+footer {
+    background-color: #090c13;
+    padding: 35px 8%;
+    text-align: center;
+    color: #c5c9d2;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 10px 0;
+}
+
+footer a {
+    color: #ff9866;
+}
+
+/* Keyboard Accessibility */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* Dark and Light Theme */
+body.light-mode {
+    background-color: #f4f1ed;
+    color: #20232c;
+}
+
+body.light-mode header,
+body.light-mode .intro {
+    background-color: #e4ded5;
+}
+
+body.light-mode .nav-links a {
+    color: #20232c;
+}
+
+body.light-mode .hero-content p,
+body.light-mode .intro p,
+body.light-mode .section-description,
+body.light-mode .card-content p {
+    color: #444444;
+}
+
+body.light-mode .rover-card {
+    background-color: #ffffff;
+}
+
+body.light-mode .discover {
+    background-color: #ded6cc;
+}
+
+body.light-mode footer {
+    background-color: #25232a;
+    color: #f4f4f4;
+}
+
+/* Responsive Design - Tablets */
+@media screen and (max-width: 900px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .rover-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Responsive Design - Mobile Phones */
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 50px 6%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .intro h2,
+    .featured h2,
+    .discover h2 {
+        font-size: 26px;
+    }
+
+    .rover-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        max-height: 280px;
+    }
+
+}
+/* Rovers page heading */
+.page-heading {
+    text-align: center;
+    padding: 70px 20px 40px;
+}
+
+.page-heading h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: #f07845;
+}
+
+.page-heading p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #cccccc;
+}
+
+/* Individual rover sections */
+.mission-section {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #1b202c;
+    border-radius: 12px;
+}
+
+.mission-section img {
+    width: 45%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.mission-content {
+    flex: 1;
+}
+
+.mission-content h2 {
+    color: #f07845;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.mission-content p {
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+.mission-content a {
+    color: #f07845;
+}
+
+/* Light theme */
+.light-mode .mission-section {
+    background-color: #ffffff;
+}
+
+.light-mode .page-heading p {
+    color: #333333;
+}
+
+/* Mobile layout */
+@media (max-width: 700px) {
+    .mission-section {
+        flex-direction: column;
+        margin: 25px 15px;
+        padding: 20px;
+    }
+
+    .mission-section img {
+        width: 100%;
+    }
+
+    .page-heading h1 {
+        font-size: 32px;
+    }
+}
+
+/* Discoveries and Gallery page improvements */
+
+.discover {
+    text-align: center;
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 50px 30px;
+    background-color: #1b202c;
+    border-radius: 12px;
+}
+
+.discover h2 {
+    color: #f07845;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.discover p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+}
+
+/* Light theme adjustments */
+.light-mode .discover {
+    background-color: #ffffff;
+}
+
+.light-mode .discover p {
+    color: #333333;
+}
+
+/* Improve links throughout the website */
+a {
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #ff9a66;
+}
+
+/* Improve page spacing on smaller screens */
+@media (max-width: 700px) {
+    .discover {
+        margin: 30px 15px;
+        padding: 35px 20px;
+    }
+}
+
+/* Mars exploration timeline */
+
+.timeline {
+    max-width: 950px;
+    margin: 60px auto;
+    padding: 30px;
+}
+
+.timeline h2 {
+    text-align: center;
+    color: #f07845;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.timeline-item {
+    background-color: #1b202c;
+    border-left: 5px solid #f07845;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.timeline-item h3 {
+    color: #f07845;
+    margin-bottom: 10px;
+}
+
+.timeline-item p {
+    line-height: 1.7;
+}
+
+.light-mode .timeline-item {
+    background-color: #ffffff;
+}
+
+@media (max-width: 700px) {
+    .timeline {
+        padding: 20px;
+        margin: 30px auto;
+    }
+}
+
+/* Accessibility: visible keyboard focus */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #ffb36b;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+/* Improve readability */
+p {
+    line-height: 1.7;
+}
+
+/* Make images responsive */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Keep links easy to recognize */
+a {
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
